@@ -1,0 +1,48 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DATA a1;
+5          infile datalines delimiter = ',';
+6          INPUT id year edu hr wage famearn selfempl salaried  married numkid age locunemp;
+7          datalines;
+108        ;
+109        RUN;
+NOTE: DATA WORK.A1
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set WORK.A1 has 100 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+110        data a2; set a1; wage1 = log(wage); run;
+NOTE: DATA WORK.A2
+
+
+NOTE: There were 100 observations read from the data set WORK.A1.
+NOTE: The data set WORK.A2 has 100 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+111        data a3;
+112        set a2;
+113        edu1 = edu**2;
+114        hr1 = hr**2;
+115        age1 = age**2;
+116        run;
+NOTE: DATA WORK.A3
+
+
+NOTE: There were 100 observations read from the data set WORK.A2.
+NOTE: The data set WORK.A3 has 100 observations and 16 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        proc panel data=a3;
+119        id id year;
+120        model wage1 =  edu hr selfempl salaried age hr1 edu1 age1/ fixone fixtwo ranone rantwo ;
+121        run;
+NOTE: PROC PANEL data=WORK.A3
+
