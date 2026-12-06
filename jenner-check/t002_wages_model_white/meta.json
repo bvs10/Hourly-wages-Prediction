@@ -1,0 +1,6 @@
+{
+  "bundle": "t002_wages_model_white",
+  "source_file": "Hourly wages prediction.sas",
+  "source_commit": "92208efeaee462b6c26f99653a0f9d915c9f1be6",
+  "notes": "Original script with the E:\\ CSV infile replaced by 100 mock rows via datalines; analysis statements unchanged (subset of sections)."
+}

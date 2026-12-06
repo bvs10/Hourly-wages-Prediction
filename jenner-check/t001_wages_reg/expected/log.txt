@@ -1,0 +1,111 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DATA a1;
+5          infile datalines delimiter = ',';
+6          INPUT id year edu hr wage famearn selfempl salaried  married numkid age locunemp;
+7          datalines;
+108        ;
+109        RUN;
+NOTE: DATA WORK.A1
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set WORK.A1 has 100 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+110        proc print data = a1 (obs = 6); run;
+NOTE: PROC PRINT data=WORK.A1
+
+
+NOTE: There were 6 observations read from the data set WORK.A1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+111
+112        data a2;
+113        set a1;
+114        wage1 = log(wage);
+115        proc print data = a2 (obs = 6); run;
+NOTE: DATA WORK.A2
+
+
+NOTE: There were 100 observations read from the data set WORK.A1.
+NOTE: The data set WORK.A2 has 100 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=WORK.A2
+
+
+NOTE: There were 6 observations read from the data set WORK.A2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+116        PROC REG data = a2; MODEL wage1 = edu hr selfempl salaried  married numkid age locunemp/selection = adjrsq sse aic; run;
+117        PROC REG data = a2; MODEL wage1 = edu hr selfempl salaried  married numkid age locunemp; run;
+NOTE: PROC REG data=WORK.A2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+118
+119        PROC REG data = a2; MODEL wage1 = edu hr selfempl salaried age; run;
+NOTE: PROC REG data=WORK.A2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+120
+121        PROC REG data = a2; MODEL wage1 = edu hr selfempl salaried age /vif; run;
+NOTE: PROC REG data=WORK.A2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+122        PROC REG data = a2; MODEL wage1 = edu hr selfempl salaried age /collin; run;
+NOTE: PROC REG data=WORK.A2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+123
+124        data a3;
+NOTE: PROC REG data=WORK.A2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+125        set a2;
+126        edu1 = edu**2;
+127        hr1 = hr**2;
+128        age1 = age**2;
+129        run;
+NOTE: DATA WORK.A3
+
+
+NOTE: There were 100 observations read from the data set WORK.A2.
+NOTE: The data set WORK.A3 has 100 observations and 16 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+130
+131        proc print data = a3 (obs = 6); run;
+NOTE: PROC PRINT data=WORK.A3
+
+
+NOTE: There were 6 observations read from the data set WORK.A3.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+132
+133        PROC REG data = a3; MODEL wage1 =  edu hr selfempl salaried age hr1 edu1 age1;run;
+NOTE: PROC REG data=WORK.A3
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals2.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics2.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals3.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics3.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals4.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics4.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals5.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics5.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals6.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals21.svg

@@ -1,0 +1,143 @@
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     1
+
+
+                                                  The PANEL Procedure
+                    Fixed One Way Estimates
+                    Dependent Variable: wage1
+
+                              Model Description
+          Estimation Method                    FixOne
+          Number of Cross Sections             20
+          Time Series Length                   5
+
+                               Fit Statistics
+          SSE                    1.3470    DFE                    75
+          MSE                    0.0180    Root MSE           0.1340
+          R-Square               0.6398
+
+                        F Test for No Fixed Effects
+          Num DF     Den DF     F Value     Pr > F
+          ----------------------------------------
+          19         75              0.73     0.7793
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1     -0.257457          1.169954    -0.2201      0.8264
+          edu             0      0.000000                 .          .           .
+          hr              1      0.002297          0.000962     2.3868      0.0195
+          selfempl        0      0.000000                 .          .           .
+          salaried        1      0.070481          0.047411     1.4866      0.1413
+          age             1      0.026969          0.043299     0.6229      0.5353
+          hr1             1     -0.000001          0.000000    -2.4310      0.0174
+          edu1            0      0.000000                 .          .           .
+          age1            1     -0.000173          0.000553    -0.3126      0.7554
+
+
+                                                  The PANEL Procedure
+                    Fixed Two Way Estimates
+                    Dependent Variable: wage1
+
+                              Model Description
+          Estimation Method                    FixTwo
+          Number of Cross Sections             20
+          Time Series Length                   5
+
+                               Fit Statistics
+          SSE                    1.3295    DFE                    72
+          MSE                    0.0185    Root MSE           0.1359
+          R-Square               0.6444
+
+                        F Test for No Fixed Effects
+          Num DF     Den DF     F Value     Pr > F
+          ----------------------------------------
+          23         72              0.63     0.8961
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1      0.682328          1.328311     0.5137      0.6090
+          edu             0      0.000000                 .          .           .
+          hr              1      0.002261          0.000980     2.3061      0.0240
+          selfempl        0      0.000000                 .          .           .
+          salaried        1      0.072919          0.048491     1.5038      0.1370
+          age             0      0.000000                 .          .           .
+          hr1             1     -0.000001          0.000000    -2.3601      0.0210
+          edu1            0      0.000000                 .          .           .
+          age1            1     -0.000164          0.000561    -0.2930      0.7704
+
+
+                                                  The PANEL Procedure
+                    Fuller and Battese Variance Components (RanOne)
+                    Dependent Variable: wage1
+
+                              Model Description
+          Estimation Method                    RanOne
+          Number of Cross Sections             20
+          Time Series Length                   5
+
+                               Fit Statistics
+          SSE                    1.5953    DFE                    91
+          MSE                    0.0175    Root MSE           0.1324
+          R-Square               0.5734
+
+                         Variance Component Estimates
+          Variance Component for Cross Sections        0.000000
+          Variance Component for Error                 0.017960
+
+                       Hausman Test for Random Effects
+          Coefficients     DF     m Value     Pr > m
+          ------------------------------------------
+          5                4           0.67     0.9544
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1     -2.309926          1.147531    -2.0130      0.0471
+          edu             1      0.217146          0.114951     1.8890      0.0621
+          hr              1      0.002286          0.000909     2.5150      0.0137
+          selfempl        1     -0.029130          0.049346    -0.5903      0.5564
+          salaried        1      0.080510          0.044630     1.8039      0.0745
+          age             1      0.041868          0.017021     2.4598      0.0158
+          hr1             1     -0.000001          0.000000    -2.5706      0.0118
+          edu1            1     -0.006118          0.004565    -1.3402      0.1835
+          age1            1     -0.000390          0.000217    -1.8004      0.0751
+
+
+                                                  The PANEL Procedure
+                    Fuller and Battese Variance Components (RanTwo)
+                    Dependent Variable: wage1
+
+                              Model Description
+          Estimation Method                    RanTwo
+          Number of Cross Sections             20
+          Time Series Length                   5
+
+                               Fit Statistics
+          SSE                    1.5953    DFE                    91
+          MSE                    0.0175    Root MSE           0.1324
+          R-Square               0.5734
+
+                         Variance Component Estimates
+          Variance Component for Cross Sections        0.000000
+          Variance Component for Time Series           0.000000
+          Variance Component for Error                 0.018465
+
+                       Hausman Test for Random Effects
+          Coefficients     DF     m Value     Pr > m
+          ------------------------------------------
+          4                3           0.43     0.9343
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1     -2.309926          1.147531    -2.0130      0.0471
+          edu             1      0.217146          0.114951     1.8890      0.0621
+          hr              1      0.002286          0.000909     2.5150      0.0137
+          selfempl        1     -0.029130          0.049346    -0.5903      0.5564
+          salaried        1      0.080510          0.044630     1.8039      0.0745
+          age             1      0.041868          0.017021     2.4598      0.0158
+          hr1             1     -0.000001          0.000000    -2.5706      0.0118
+          edu1            1     -0.006118          0.004565    -1.3402      0.1835
+          age1            1     -0.000390          0.000217    -1.8004      0.0751
+

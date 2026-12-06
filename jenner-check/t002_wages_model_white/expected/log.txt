@@ -1,0 +1,55 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DATA a1;
+5          infile datalines delimiter = ',';
+6          INPUT id year edu hr wage famearn selfempl salaried  married numkid age locunemp;
+7          datalines;
+108        ;
+109        RUN;
+NOTE: DATA WORK.A1
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set WORK.A1 has 100 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+110        data a2; set a1; wage1 = log(wage); run;
+NOTE: DATA WORK.A2
+
+
+NOTE: There were 100 observations read from the data set WORK.A1.
+NOTE: The data set WORK.A2 has 100 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+111        data a3;
+112        set a2;
+113        edu1 = edu**2;
+114        hr1 = hr**2;
+115        age1 = age**2;
+116        run;
+NOTE: DATA WORK.A3
+
+
+NOTE: There were 100 observations read from the data set WORK.A2.
+NOTE: The data set WORK.A3 has 100 observations and 16 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        PROC MODEL data=a3;
+119        parms b0 b1 b2 b3 b4 b5 b6 b7 b8;
+120        wage1=b0+b1*edu+ b2*hr + b3*selfempl + b4*salaried + b5*age +b6*edu1 +b7*hr1 +b8*age1;
+121        fit wage1 / white out=resid outresid; run;
+NOTE: PROC MODEL data=WORK.A3
+
+NOTE:   Equations: 1, Parameters: 9, FIT statements: 1, SOLVE statements: 0
+NOTE: The Final Convergence Criteria table (ODS ConvCrit: R, PPC, RPC, Object, Trace(S), Objective Value) is not produced by PROC MODEL in Jenner -- those convergence measures are internal to the SAS minimizer and are not available here (see SAS spec etsug#03786, etsug#03672).
+NOTE: Output dataset WORK.RESID created with 100 observations.
+NOTE: ODS plot written: ./ods_output/model_residuals.svg
+NOTE: ODS plot written: ./ods_output/model_fit.svg
+NOTE: ODS plot written: ./ods_output/model_diagnostics.svg
+NOTE: PROC MODEL completed. 1 model(s) processed.

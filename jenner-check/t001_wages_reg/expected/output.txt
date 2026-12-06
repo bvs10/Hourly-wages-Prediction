@@ -1,0 +1,485 @@
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     1
+
+  Obs    id    year    edu     hr      wage    famearn    selfempl    salaried    married    numkid    age    locunemp
+
+   1      1      1      12    1549    11.69     81510         0           1          0          2       27       6.5
+   2      1      2      12    1928    12.87     89115         0           1          1          3       28       3.4
+   3      1      3      12    1626    11.86     66993         0           0          0          0       29       6.5
+   4      1      4      12    2070    11.70     89830         0           0          1          1       30       6.2
+   5      1      5      12    1815    10.81     39624         0           1          0          0       31       6.5
+   6      2      1      10    1710    12.39     76027         1           0          1          3       41       7.7
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     2
+
+   Obs   id   year   edu    hr     wage   famearn   selfempl   salaried   married   numkid   age   locunemp    wage1
+
+    1     1     1     12   1549   11.69    81510        0          1         0         2      27      6.5     2.45873
+    2     1     2     12   1928   12.87    89115        0          1         1         3      28      3.4     2.55490
+    3     1     3     12   1626   11.86    66993        0          0         0         0      29      6.5     2.47317
+    4     1     4     12   2070   11.70    89830        0          0         1         1      30      6.2     2.45959
+    5     1     5     12   1815   10.81    39624        0          1         0         0      31      6.5     2.38047
+    6     2     1     10   1710   12.39    76027        1          0         1         3      41      7.7     2.51689
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: wage1                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Adjusted R-Square Selection Method                                                 
+
+Model Index  Number in Model  Adjusted R-Square  R-Square        AIC       SSE  Variables in Model                                  
+-----------  ---------------  -----------------  --------  ---------  --------  ----------------------------------------------------
+          1                5             0.5051    0.5301  -392.1586   1.75696  edu salaried married numkid age                     
+          2                4             0.5050    0.5250  -393.0734   1.77613  edu salaried married age                            
+          3                6             0.5043    0.5343  -391.0616   1.74117  edu hr salaried married numkid age                  
+          4                5             0.5041    0.5292  -391.9606   1.76044  edu hr salaried married age                         
+          5                5             0.5020    0.5271  -391.5279   1.76807  edu salaried married age locunemp                   
+          6                6             0.5015    0.5317  -390.5048   1.75089  edu hr salaried married age locunemp                
+          7                6             0.5013    0.5316  -390.4688   1.75152  edu salaried married numkid age locunemp            
+          8                7             0.5008    0.5361  -389.4464   1.73448  edu hr salaried married numkid age locunemp         
+          9                6             0.4999    0.5302  -390.1815   1.75656  edu selfempl salaried married numkid age            
+         10                5             0.4998    0.5251  -391.0957   1.77573  edu selfempl salaried married age                   
+         11                4             0.4996    0.5198  -391.9855   1.79556  edu salaried numkid age                             
+         12                3             0.4996    0.5147  -392.9356   1.81451  edu salaried age                                    
+         13                7             0.4990    0.5344  -389.0798   1.74085  edu hr selfempl salaried married numkid age         
+         14                6             0.4989    0.5293  -389.9783   1.76013  edu hr selfempl salaried married age                
+         15                5             0.4980    0.5234  -390.7319   1.78220  edu hr salaried numkid age                          
+         16                4             0.4980    0.5183  -391.6691   1.80125  edu hr salaried age                                 
+         17                6             0.4967    0.5272  -389.5419   1.76783  edu selfempl salaried married age locunemp          
+         18                7             0.4962    0.5318  -388.5144   1.75072  edu hr selfempl salaried married age locunemp       
+         19                7             0.4960    0.5316  -388.4845   1.75124  edu selfempl salaried married numkid age locunemp   
+         20                8             0.4954    0.5362  -387.4574   1.73429  edu hr selfempl salaried married numkid age locunemp
+         21                4             0.4951    0.5155  -391.0891   1.81172  edu salaried age locunemp                           
+         22                5             0.4946    0.5202  -390.0609   1.79420  edu salaried numkid age locunemp                    
+         23                4             0.4943    0.5147  -390.9417   1.81440  edu selfempl salaried age                           
+         24                5             0.4943    0.5198  -389.9918   1.79544  edu selfempl salaried numkid age                    
+         25                5             0.4936    0.5192  -389.8614   1.79779  edu hr salaried age locunemp                        
+         26                6             0.4931    0.5239  -388.8350   1.78037  edu hr salaried numkid age locunemp                 
+         27                5             0.4927    0.5183  -389.6728   1.80118  edu hr selfempl salaried age                        
+         28                6             0.4926    0.5234  -388.7357   1.78214  edu hr selfempl salaried numkid age                 
+         29                5             0.4897    0.5155  -389.0923   1.81167  edu selfempl salaried age locunemp                  
+         30                6             0.4892    0.5202  -388.0650   1.79413  edu selfempl salaried numkid age locunemp           
+         31                5             0.4890    0.5148  -388.9485   1.81427  edu selfempl married numkid age                     
+         32                4             0.4888    0.5094  -389.8537   1.83425  edu selfempl married age                            
+         33                6             0.4882    0.5192  -387.8627   1.79776  edu hr selfempl salaried age locunemp               
+         34                7             0.4876    0.5239  -386.8369   1.78033  edu hr selfempl salaried numkid age locunemp        
+         35                6             0.4871    0.5182  -387.6558   1.80149  edu hr selfempl married numkid age                  
+         36                5             0.4869    0.5128  -388.5470   1.82157  edu hr selfempl married age                         
+         37                5             0.4845    0.5105  -388.0789   1.83012  edu selfempl married age locunemp                   
+         38                6             0.4841    0.5154  -387.0753   1.81198  edu selfempl married numkid age locunemp            
+         39                4             0.4832    0.5041  -388.7717   1.85420  edu selfempl numkid age                             
+         40                3             0.4832    0.4988  -389.7123   1.87395  edu selfempl age                                    
+         41                6             0.4828    0.5142  -386.8230   1.81655  edu hr selfempl married age locunemp                
+         42                7             0.4824    0.5190  -385.8213   1.79851  edu hr selfempl married numkid age locunemp         
+         43                5             0.4807    0.5069  -387.3443   1.84361  edu hr selfempl numkid age                          
+         44                4             0.4806    0.5016  -388.2735   1.86346  edu hr selfempl age                                 
+         45                4             0.4779    0.4990  -387.7526   1.87319  edu selfempl age locunemp                           
+         46                5             0.4778    0.5041  -386.7785   1.85407  edu selfempl numkid age locunemp                    
+         47                5             0.4754    0.5019  -386.3299   1.86241  edu hr selfempl age locunemp                        
+         48                6             0.4752    0.5070  -385.3584   1.84335  edu hr selfempl numkid age locunemp                 
+         49                4             0.4628    0.4845  -384.8883   1.92762  edu married numkid age                              
+         50                3             0.4625    0.4788  -385.7925   1.94886  edu married age                                     
+         51                5             0.4599    0.4872  -383.4220   1.91736  edu hr married numkid age                           
+         52                4             0.4597    0.4815  -384.3142   1.93872  edu hr married age                                  
+         53                3             0.4595    0.4759  -385.2443   1.95957  edu numkid age                                      
+         54                2             0.4594    0.4703  -386.1789   1.98056  edu age                                             
+         55                4             0.4575    0.4794  -383.9045   1.94668  edu married age locunemp                            
+         56                5             0.4573    0.4847  -382.9346   1.92673  edu married numkid age locunemp                     
+         57                4             0.4562    0.4782  -383.6826   1.95100  edu hr numkid age                                   
+         58                3             0.4561    0.4726  -384.6074   1.97210  edu hr age                                          
+         59                5             0.4547    0.4822  -382.4561   1.93597  edu hr married age locunemp                         
+         60                6             0.4545    0.4876  -381.4882   1.91609  edu hr married numkid age locunemp                  
+         61                4             0.4539    0.4759  -383.2446   1.95957  edu numkid age locunemp                             
+         62                3             0.4538    0.4704  -384.1897   1.98035  edu age locunemp                                    
+         63                4             0.4505    0.4727  -382.6255   1.97174  edu hr age locunemp                                 
+         64                5             0.4505    0.4782  -381.6829   1.95100  edu hr numkid age locunemp                          
+         65                4             0.2698    0.2993  -354.1956   2.62011  edu selfempl salaried numkid                        
+         66                5             0.2686    0.3055  -353.0909   2.59675  edu hr selfempl salaried numkid                     
+         67                5             0.2683    0.3053  -353.0542   2.59770  edu selfempl salaried married numkid                
+         68                6             0.2678    0.3122  -352.0545   2.57185  edu hr selfempl salaried married numkid             
+         69                7             0.2677    0.3194  -351.1165   2.54468  edu hr selfempl salaried married numkid locunemp    
+         70                3             0.2674    0.2896  -354.8222   2.65634  edu salaried numkid                                 
+         71                6             0.2673    0.3117  -351.9828   2.57369  edu selfempl salaried married numkid locunemp       
+         72                6             0.2667    0.3111  -351.9014   2.57579  edu hr selfempl salaried married locunemp           
+         73                3             0.2666    0.2889  -354.7201   2.65905  edu selfempl salaried                               
+         74                4             0.2665    0.2961  -353.7510   2.63178  edu salaried married numkid                         
+         75                5             0.2664    0.3034  -352.7917   2.60453  edu selfempl salaried numkid locunemp               
+         76                5             0.2662    0.3032  -352.7652   2.60522  edu selfempl salaried married locunemp              
+         77                4             0.2660    0.2956  -353.6797   2.63366  edu hr salaried numkid                              
+         78                5             0.2658    0.3029  -352.7163   2.60650  edu hr salaried married numkid                      
+         79                6             0.2657    0.3102  -351.7686   2.57921  edu hr selfempl salaried numkid locunemp            
+         80                2             0.2656    0.2804  -355.5390   2.69064  edu numkid                                          
+         81                4             0.2654    0.2951  -353.6020   2.63570  edu hr selfempl salaried                            
+         82                6             0.2652    0.3097  -351.6956   2.58110  edu hr salaried married numkid locunemp             
+         83                4             0.2650    0.2947  -353.5509   2.63705  edu selfempl salaried locunemp                      
+         84                4             0.2650    0.2947  -353.5494   2.63709  edu selfempl salaried married                       
+         85                5             0.2650    0.3021  -352.6059   2.60938  edu salaried married numkid locunemp                
+         86                5             0.2646    0.3018  -352.5553   2.61070  hr selfempl married age locunemp                    
+         87                5             0.2645    0.3016  -352.5334   2.61127  edu hr selfempl salaried married                    
+         88                5             0.2644    0.3016  -352.5287   2.61139  edu hr selfempl salaried locunemp                   
+         89                3             0.2641    0.2864  -354.3825   2.66804  edu married numkid                                  
+         90                2             0.2640    0.2788  -355.3230   2.69646  edu salaried                                        
+         91                5             0.2638    0.3010  -352.4471   2.61352  edu hr salaried married locunemp                    
+         92                4             0.2636    0.2934  -353.3553   2.64221  edu salaried married locunemp                       
+         93                4             0.2636    0.2933  -353.3488   2.64239  edu salaried numkid locunemp                        
+         94                3             0.2632    0.2855  -354.2470   2.67166  edu hr numkid                                       
+         95                6             0.2630    0.3077  -351.4036   2.58864  hr selfempl salaried married age locunemp           
+         96                3             0.2630    0.2853  -354.2217   2.67234  edu salaried married                                
+         97                5             0.2626    0.2999  -352.2802   2.61789  edu hr salaried numkid locunemp                     
+         98                3             0.2626    0.2849  -354.1669   2.67380  edu hr salaried                                     
+         99                4             0.2623    0.2921  -353.1785   2.64689  edu hr married numkid                               
+        100                4             0.2622    0.2920  -353.1706   2.64710  edu hr salaried married                             
+        101                1             0.2622    0.2696  -356.0546   2.73088  edu                                                 
+        102                3             0.2619    0.2842  -354.0731   2.67631  edu salaried locunemp                               
+        103                4             0.2610    0.2909  -353.0049   2.65149  edu hr salaried locunemp                            
+        104                4             0.2607    0.2906  -352.9608   2.65266  edu married numkid locunemp                         
+        105                2             0.2606    0.2756  -354.8702   2.70870  edu married                                         
+        106                3             0.2604    0.2828  -353.8753   2.68161  edu numkid locunemp                                 
+        107                2             0.2598    0.2747  -354.7512   2.71192  edu hr                                              
+        108                5             0.2593    0.2967  -351.8333   2.62961  edu hr married numkid locunemp                      
+        109                3             0.2590    0.2814  -353.6813   2.68682  edu married locunemp                                
+        110                3             0.2588    0.2812  -353.6525   2.68759  edu hr married                                      
+        111                4             0.2587    0.2887  -352.6934   2.65976  selfempl married age locunemp                       
+        112                2             0.2584    0.2734  -354.5736   2.71674  edu locunemp                                        
+        113                3             0.2582    0.2807  -353.5813   2.68950  edu selfempl numkid                                 
+        114                4             0.2582    0.2882  -352.6268   2.66153  edu hr numkid locunemp                              
+        115                5             0.2578    0.2953  -351.6321   2.63491  hr salaried married age locunemp                    
+        116                4             0.2577    0.2877  -352.5541   2.66347  edu hr married locunemp                             
+        117                6             0.2574    0.3024  -350.6482   2.60827  hr selfempl married numkid age locunemp             
+        118                4             0.2569    0.2869  -352.4463   2.66634  edu selfempl married numkid                         
+        119                3             0.2563    0.2789  -353.3241   2.69643  edu hr locunemp                                     
+        120                4             0.2558    0.2859  -352.3076   2.67004  edu hr selfempl numkid                              
+        121                5             0.2558    0.2934  -351.3561   2.64219  selfempl salaried married age locunemp              
+        122                7             0.2556    0.3082  -349.4786   2.58670  hr selfempl salaried married numkid age locunemp    
+        123                5             0.2551    0.2927  -351.2674   2.64454  edu hr selfempl married numkid                      
+        124                2             0.2549    0.2699  -354.0923   2.72985  edu selfempl                                        
+        125                5             0.2536    0.2913  -351.0630   2.64995  edu selfempl married numkid locunemp                
+        126                3             0.2534    0.2760  -352.9279   2.70714  edu selfempl married                                
+        127                4             0.2531    0.2833  -351.9380   2.67993  edu selfempl numkid locunemp                        
+        128                3             0.2525    0.2751  -352.8062   2.71043  edu hr selfempl                                     
+        129                6             0.2524    0.2977  -349.9719   2.62597  edu hr selfempl married numkid locunemp             
+        130                4             0.2519    0.2822  -351.7838   2.68406  edu selfempl married locunemp                       
+        131                4             0.2516    0.2818  -351.7340   2.68540  edu hr selfempl married                             
+        132                5             0.2515    0.2893  -350.7782   2.65751  selfempl married numkid age locunemp                
+        133                3             0.2512    0.2739  -352.6361   2.71505  edu selfempl locunemp                               
+        134                5             0.2510    0.2888  -350.7139   2.65922  edu hr selfempl numkid locunemp                     
+        135                5             0.2508    0.2887  -350.6930   2.65977  edu hr selfempl married locunemp                    
+        136                4             0.2503    0.2806  -351.5598   2.69008  hr selfempl married age                             
+        137                6             0.2503    0.2957  -349.6875   2.63345  hr salaried married numkid age locunemp             
+        138                4             0.2494    0.2797  -351.4434   2.69322  salaried married age locunemp                       
+        139                4             0.2491    0.2795  -351.4111   2.69409  edu hr selfempl locunemp                            
+        140                6             0.2483    0.2939  -349.4254   2.64036  selfempl salaried married numkid age locunemp       
+        141                5             0.2457    0.2838  -350.0087   2.67803  hr selfempl salaried married age                    
+        142                3             0.2456    0.2685  -351.8952   2.73524  selfempl married age                                
+        143                5             0.2439    0.2821  -349.7787   2.68420  hr selfempl married numkid age                      
+        144                5             0.2418    0.2801  -349.4931   2.69188  salaried married numkid age locunemp                
+        145                4             0.2402    0.2709  -350.2300   2.72609  selfempl salaried married age                       
+        146                4             0.2400    0.2707  -350.2000   2.72691  hr selfempl age locunemp                            
+        147                4             0.2392    0.2700  -350.0975   2.72971  selfempl married numkid age                         
+        148                6             0.2391    0.2853  -348.2153   2.67251  hr selfempl salaried married numkid age             
+        149                5             0.2374    0.2759  -348.9119   2.70757  hr selfempl salaried age locunemp                   
+        150                4             0.2368    0.2676  -349.7789   2.73842  hr salaried married age                             
+        151                3             0.2361    0.2593  -350.6479   2.76957  selfempl age locunemp                               
+        152                5             0.2336    0.2723  -348.4217   2.72088  selfempl salaried married numkid age                
+        153                3             0.2331    0.2564  -350.2556   2.78045  hr selfempl age                                     
+        154                4             0.2328    0.2638  -349.2619   2.75262  hr salaried age locunemp                            
+        155                5             0.2326    0.2714  -348.2943   2.72434  hr selfempl numkid age locunemp                     
+        156                4             0.2324    0.2634  -349.2087   2.75408  selfempl salaried age locunemp                      
+        157                3             0.2302    0.2535  -349.8707   2.79118  salaried married age                                
+        158                2             0.2301    0.2456  -350.8183   2.82071  selfempl age                                        
+        159                5             0.2301    0.2689  -347.9588   2.73350  hr salaried married numkid age                      
+        160                6             0.2298    0.2764  -346.9896   2.70547  hr selfempl salaried numkid age locunemp            
+        161                4             0.2288    0.2599  -348.7347   2.76716  selfempl numkid age locunemp                        
+        162                4             0.2283    0.2595  -348.6744   2.76883  hr selfempl salaried age                            
+        163                3             0.2268    0.2502  -349.4286   2.80354  salaried age locunemp                               
+        164                4             0.2266    0.2578  -348.4492   2.77508  hr selfempl numkid age                              
+        165                5             0.2251    0.2643  -347.3202   2.75101  hr salaried numkid age locunemp                     
+        166                5             0.2248    0.2640  -347.2811   2.75209  selfempl salaried numkid age locunemp               
+        167                3             0.2245    0.2480  -349.1351   2.81179  selfempl salaried age                               
+        168                3             0.2234    0.2470  -348.9981   2.81564  selfempl numkid age                                 
+        169                4             0.2234    0.2547  -348.0354   2.78658  salaried married numkid age                         
+        170                5             0.2215    0.2608  -346.8566   2.76379  hr selfempl salaried numkid age                     
+        171                3             0.2207    0.2443  -348.6412   2.82571  hr salaried age                                     
+        172                4             0.2191    0.2506  -347.4815   2.80206  salaried numkid age locunemp                        
+        173                4             0.2177    0.2493  -347.3051   2.80701  selfempl salaried numkid age                        
+        174                2             0.2158    0.2316  -348.9787   2.87308  salaried age                                        
+        175                4             0.2137    0.2455  -346.8002   2.82122  hr salaried numkid age                              
+        176                3             0.2088    0.2327  -347.1251   2.86887  salaried numkid age                                 
+        177                4             0.1934    0.2260  -344.2505   2.89407  hr married age locunemp                             
+        178                3             0.1892    0.2138  -344.6893   2.93961  married age locunemp                                
+        179                5             0.1855    0.2267  -342.3353   2.89162  hr married numkid age locunemp                      
+        180                4             0.1814    0.2144  -342.7671   2.93732  married numkid age locunemp                         
+        181                3             0.1806    0.2055  -343.6325   2.97084  hr married age                                      
+        182                2             0.1777    0.1943  -344.2337   3.01269  married age                                         
+        183                3             0.1743    0.1993  -342.8633   2.99378  hr age locunemp                                     
+        184                4             0.1736    0.2070  -341.8298   2.96499  hr married numkid age                               
+        185                2             0.1719    0.1887  -343.5394   3.03368  age locunemp                                        
+        186                3             0.1706    0.1957  -342.4169   3.00717  married numkid age                                  
+        187                2             0.1683    0.1851  -343.1015   3.04699  hr age                                              
+        188                1             0.1666    0.1750  -343.8755   3.08458  age                                                 
+        189                4             0.1663    0.2000  -340.9498   2.99119  hr numkid age locunemp                              
+        190                3             0.1640    0.1893  -341.6194   3.03125  numkid age locunemp                                 
+        191                3             0.1611    0.1865  -341.2785   3.04160  hr numkid age                                       
+        192                2             0.1594    0.1764  -342.0407   3.07949  numkid age                                          
+        193                4             0.0531    0.0914  -328.2151   3.39743  hr salaried married locunemp                        
+        194                5             0.0454    0.0936  -326.4649   3.38895  hr salaried married numkid locunemp                 
+        195                4             0.0438    0.0825  -327.2400   3.43072  hr selfempl married locunemp                        
+        196                5             0.0431    0.0914  -326.2171   3.39736  hr selfempl salaried married locunemp               
+        197                3             0.0426    0.0716  -328.0671   3.47120  salaried married locunemp                           
+        198                5             0.0364    0.0851  -325.5273   3.42088  hr selfempl married numkid locunemp                 
+        199                3             0.0361    0.0653  -327.3817   3.49507  hr married locunemp                                 
+        200                3             0.0355    0.0648  -327.3273   3.49697  hr salaried locunemp                                
+        201                3             0.0353    0.0645  -327.3012   3.49788  selfempl married locunemp                           
+        202                6             0.0352    0.0937  -324.4691   3.38881  hr selfempl salaried married numkid locunemp        
+        203                4             0.0349    0.0739  -326.3051   3.46294  salaried married numkid locunemp                    
+        204                4             0.0327    0.0717  -326.0765   3.47087  selfempl salaried married locunemp                  
+        205                2             0.0287    0.0483  -327.5867   3.55837  married locunemp                                    
+        206                4             0.0284    0.0677  -325.6378   3.48613  hr married numkid locunemp                          
+        207                4             0.0278    0.0671  -325.5759   3.48829  hr salaried numkid locunemp                         
+        208                4             0.0278    0.0671  -325.5747   3.48833  selfempl married numkid locunemp                    
+        209                2             0.0275    0.0471  -327.4593   3.56291  salaried locunemp                                   
+        210                3             0.0272    0.0567  -326.4706   3.52706  hr selfempl locunemp                                
+        211                4             0.0254    0.0648  -325.3291   3.49691  hr selfempl salaried locunemp                       
+        212                5             0.0247    0.0740  -324.3189   3.46247  selfempl salaried married numkid locunemp           
+        213                2             0.0213    0.0411  -326.8275   3.58549  hr locunemp                                         
+        214                3             0.0210    0.0507  -325.8315   3.54967  married numkid locunemp                             
+        215                2             0.0209    0.0406  -326.7810   3.58716  selfempl locunemp                                   
+        216                3             0.0205    0.0502  -325.7817   3.55144  hr salaried married                                 
+        217                4             0.0198    0.0594  -324.7542   3.51707  hr selfempl numkid locunemp                         
+        218                3             0.0197    0.0494  -325.6970   3.55445  salaried numkid locunemp                            
+        219                5             0.0175    0.0671  -323.5798   3.48815  hr selfempl salaried numkid locunemp                
+        220                3             0.0174    0.0472  -325.4677   3.56261  selfempl salaried locunemp                          
+        221                3             0.0160    0.0459  -325.3264   3.56765  hr selfempl married                                 
+        222                1             0.0159    0.0259  -327.2554   3.64230  locunemp                                            
+        223                4             0.0151    0.0549  -324.2791   3.53382  hr salaried married numkid                          
+        224                3             0.0136    0.0435  -325.0821   3.57637  hr numkid locunemp                                  
+        225                3             0.0133    0.0432  -325.0521   3.57745  selfempl numkid locunemp                            
+        226                2             0.0129    0.0328  -325.9682   3.61643  hr salaried                                         
+        227                2             0.0124    0.0324  -325.9217   3.61811  salaried married                                    
+        228                4             0.0109    0.0509  -323.8546   3.54885  hr selfempl married numkid                          
+        229                2             0.0107    0.0307  -325.7473   3.62443  hr married                                          
+        230                4             0.0106    0.0506  -323.8241   3.54993  hr selfempl salaried married                        
+        231                4             0.0095    0.0495  -323.7095   3.55400  selfempl salaried numkid locunemp                   
+        232                2             0.0093    0.0293  -325.6078   3.62949  selfempl married                                    
+        233                2             0.0085    0.0285  -325.5285   3.63237  hr selfempl                                         
+        234                2             0.0082    0.0283  -325.4996   3.63342  numkid locunemp                                     
+        235                3             0.0072    0.0373  -324.4309   3.59974  hr salaried numkid                                  
+        236                3             0.0068    0.0369  -324.3946   3.60105  salaried married numkid                             
+        237                1             0.0064    0.0164  -326.2883   3.67770  salaried                                            
+        238                3             0.0052    0.0353  -324.2268   3.60709  hr married numkid                                   
+        239                5             0.0052    0.0554  -322.3316   3.53196  hr selfempl salaried married numkid                 
+        240                1             0.0050    0.0150  -326.1463   3.68292  married                                             
+        241                1             0.0043    0.0144  -326.0816   3.68531  hr                                                  
+        242                3             0.0040    0.0342  -324.1110   3.61127  selfempl married numkid                             
+        243                1             0.0033    0.0134  -325.9783   3.68912  selfempl                                            
+        244                3             0.0031    0.0333  -324.0197   3.61457  hr selfempl numkid                                  
+        245                3             0.0029    0.0331  -324.0026   3.61519  hr selfempl salaried                                
+        246                3             0.0027    0.0330  -323.9840   3.61586  selfempl salaried married                           
+        247                2             0.0006    0.0208  -324.7303   3.66148  salaried numkid                                     
+        248                2            -0.0007    0.0195  -324.6046   3.66608  married numkid                                      
+        249                2            -0.0014    0.0188  -324.5292   3.66885  hr numkid                                           
+        250                2            -0.0023    0.0180  -324.4482   3.67182  selfempl numkid                                     
+        251                4            -0.0028    0.0377  -322.4741   3.59818  hr selfempl salaried numkid                         
+        252                4            -0.0029    0.0376  -322.4689   3.59837  selfempl salaried married numkid                    
+        253                2            -0.0033    0.0169  -324.3405   3.67578  selfempl salaried                                   
+        254                1            -0.0059    0.0043  -325.0621   3.72307  numkid                                              
+        255                3            -0.0092    0.0214  -322.7929   3.65919  selfempl salaried numkid                            
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: wage1                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   8   2.00481   0.25060     13.15    <.0001
+                           Error                  91   1.73429   0.01906                    
+                           Corrected Total        99   3.73910                              
+
+                               Root MSE             0.13805    R-Square            0.5362
+                               Dependent Mean       2.57684    Adj R-Sq            0.4954
+                               Coeff Var            5.35737
+
+                                                  Parameter Estimates                         
+
+                          Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  -----------  --------------  --------  --------
+                          Intercept         1      1.40224         0.21038      6.67    <.0001
+                          edu               1      0.06672         0.00998      6.69    <.0001
+                          hr                1  -0.00005581      0.00005917     -0.94    0.3481
+                          selfempl          1     -0.00506         0.05040     -0.10    0.9203
+                          salaried          1      0.08542         0.04653      1.84    0.0697
+                          married           1      0.04422         0.02845      1.55    0.1236
+                          numkid            1      0.01232         0.01327      0.93    0.3556
+                          age               1      0.01090         0.00167      6.52    <.0001
+                          locunemp          1     -0.00488         0.00832     -0.59    0.5588
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: wage1                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   1.93792   0.38758     20.23    <.0001
+                           Error                  94   1.80118   0.01916                    
+                           Corrected Total        99   3.73910                              
+
+                               Root MSE             0.13843    R-Square            0.5183
+                               Dependent Mean       2.57684    Adj R-Sq            0.4927
+                               Coeff Var            5.37189
+
+                                                  Parameter Estimates                         
+
+                          Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  -----------  --------------  --------  --------
+                          Intercept         1      1.37561         0.19134      7.19    <.0001
+                          edu               1      0.06881         0.00968      7.11    <.0001
+                          hr                1  -0.00004911      0.00005913     -0.83    0.4083
+                          selfempl          1     -0.00297         0.05042     -0.06    0.9532
+                          salaried          1      0.08364         0.04639      1.80    0.0746
+                          age               1      0.01098         0.00166      6.60    <.0001
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     6
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: wage1                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   1.93792   0.38758     20.23    <.0001
+                           Error                  94   1.80118   0.01916                    
+                           Corrected Total        99   3.73910                              
+
+                               Root MSE             0.13843    R-Square            0.5183
+                               Dependent Mean       2.57684    Adj R-Sq            0.4927
+                               Coeff Var            5.37189
+
+                                                  Parameter Estimates                                   
+
+                Variable         DF     Estimate  Standard Error   t Value  Pr > |t|  Variance Inflation
+                ---------  --------  -----------  --------------  --------  --------  ------------------
+                Intercept         1      1.37561         0.19134      7.19    <.0001                   0
+                edu               1      0.06881         0.00968      7.11    <.0001             1.07144
+                hr                1  -0.00004911      0.00005913     -0.83    0.4083             1.01547
+                selfempl          1     -0.00297         0.05042     -0.06    0.9532             3.01884
+                salaried          1      0.08364         0.04639      1.80    0.0746             2.79011
+                age               1      0.01098         0.00166      6.60    <.0001             1.12013
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: wage1                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   1.93792   0.38758     20.23    <.0001
+                           Error                  94   1.80118   0.01916                    
+                           Corrected Total        99   3.73910                              
+
+                               Root MSE             0.13843    R-Square            0.5183
+                               Dependent Mean       2.57684    Adj R-Sq            0.4927
+                               Coeff Var            5.37189
+
+                                                  Parameter Estimates                         
+
+                          Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  -----------  --------------  --------  --------
+                          Intercept         1      1.37561         0.19134      7.19    <.0001
+                          edu               1      0.06881         0.00968      7.11    <.0001
+                          hr                1  -0.00004911      0.00005913     -0.83    0.4083
+                          selfempl          1     -0.00297         0.05042     -0.06    0.9532
+                          salaried          1      0.08364         0.04639      1.80    0.0746
+                          age               1      0.01098         0.00166      6.60    <.0001
+
+                                                Collinearity Diagnostics                                         
+
+                                                                    Proportion of Variation
+         Number  Eigenvalue  Condition Index    Intercept         edu          hr  selfempl  salaried         age
+       --------  ----------  ---------------  -----------  ----------  ----------  --------  --------  ----------
+              1     4.84622          1.00000   0.00022117  0.00057368  0.00060084   0.00344   0.00387     0.00185
+              2     1.00477          2.19618  7.504497E-7  0.00001232  0.00000434   0.12687   0.06613  0.00016029
+              3     0.09244          7.24036      0.00193     0.01354     0.00526   0.75058   0.85401     0.01942
+              4     0.03734         11.39195      0.00551     0.03348     0.04413   0.02481   0.00382     0.90266
+              5     0.01541         17.73119   0.00004430     0.41655     0.48926   0.04300   0.02760     0.00487
+              6     0.00381         35.68480      0.99229     0.53584     0.46075   0.05130   0.04456     0.07105
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     8
+
+       Obs id year edu  hr   wage famearn selfempl salaried married numkid age locunemp  wage1  edu1   hr1   age1
+
+        1   1   1   12 1549 11.69  81510      0        1       0       2    27    6.5   2.45873  144 2399401  729
+        2   1   2   12 1928 12.87  89115      0        1       1       3    28    3.4   2.55490  144 3717184  784
+        3   1   3   12 1626 11.86  66993      0        0       0       0    29    6.5   2.47317  144 2643876  841
+        4   1   4   12 2070 11.70  89830      0        0       1       1    30    6.2   2.45959  144 4284900  900
+        5   1   5   12 1815 10.81  39624      0        1       0       0    31    6.5   2.38047  144 3294225  961
+        6   2   1   10 1710 12.39  76027      1        0       1       3    41    7.7   2.51689  100 2924100 1681
+
+                                                   The Jenner System                13:59 Sunday, December 6, 2026     9
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: wage1                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   8   2.14382   0.26798     15.29    <.0001
+                           Error                  91   1.59527   0.01753                    
+                           Corrected Total        99   3.73910                              
+
+                               Root MSE             0.13240    R-Square            0.5734
+                               Dependent Mean       2.57684    Adj R-Sq            0.5358
+                               Coeff Var            5.13818
+
+                                                  Parameter Estimates                         
+
+                          Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  -----------  --------------  --------  --------
+                          Intercept         1     -2.30993         1.14753     -2.01    0.0471
+                          edu               1      0.21715         0.11495      1.89    0.0621
+                          hr                1      0.00229      0.00090879      2.52    0.0137
+                          selfempl          1     -0.02913         0.04935     -0.59    0.5564
+                          salaried          1      0.08051         0.04463      1.80    0.0745
+                          age               1      0.04187         0.01702      2.46    0.0158
+                          hr1               1  -6.01899E-7     2.341465E-7     -2.57    0.0118
+                          edu1              1     -0.00612         0.00457     -1.34    0.1835
+                          age1              1  -0.00039050      0.00021689     -1.80    0.0751
+
